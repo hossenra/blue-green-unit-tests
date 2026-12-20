@@ -1,5 +1,5 @@
 pipeline {
-    agent { label 'linux-agent' }   // no agent connected yet? use: agent any
+    agent any
 
     options {
         timestamps()
